@@ -64,4 +64,4 @@ Local IP: 192.168.18.231
 ```
 
 # Notes
-py-local is not currently available on Windows. It will be integrated there after a few updates. I'm also working on optimization. I'm also working on optimization now, so don't forget to check latest updates for better experience using py-local!
+py-local is not currently available on Windows. It will be integrated there after a few updates. I'm also working on optimization now, so don't forget to check latest updates for better experience using py-local!
